@@ -1,0 +1,54 @@
+body {background-color:#ffeaea;
+    background-image:url(strawberrybg.png);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-size: 100% 100%;
+    min-height: 60vh;
+    padding: 10vw;
+    margin: 0;
+}
+
+
+h1 {text-align:center
+    ;color:#931A23
+    ;font-family: "Lucida Handwriting"
+    ;text-decoration:underline
+    ;font-weight:bold}
+
+h3 {text-align:center
+    ;color:#D24C49
+    ;font-family:Verdana}
+
+h4 {text-align:center
+    ;color:#e25250
+    ;font-family:Verdana}
+
+
+.mylink {display:block
+    ;text-align:center
+    ;color:#D24C49
+    ;font-family: Verdana, Geneva, Tahoma, sans-serif
+    ;background-color:#ffd7d7
+    ;border:solid
+    ;width: 400px
+    ;height:40%
+    ;margin-bottom:20px
+
+    ;border-color:#ffb2b2
+}
+
+#parent1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 3;
+}
+
+#parent1 div {
+    text-align: center;
+    font-size: 20;
+    flex-shrink: 3;
+}
+
+
